@@ -1,0 +1,346 @@
+{
+  "schema": 1,
+  "updated_at": "2026-11-12T14:37:56Z",
+  "packages": [
+    {
+      "province": "北京",
+      "province_en": "beijing",
+      "version": "1.0",
+      "file": "beijing_v2.bin",
+      "size": 26826812,
+      "sha256": "e14aeb259ac223c76f31a33b2c4c61c7b5023e4114950603ae770d58c1b32809",
+      "coverage": "北京全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "天津",
+      "province_en": "tianjin",
+      "version": "1.0",
+      "file": "tianjin_v2.bin",
+      "size": 15359486,
+      "sha256": "b20a297020486f2d7069a77adbf7bd058e5e1b9e36a0e85c9101868231fd8c00",
+      "coverage": "天津全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "河北",
+      "province_en": "hebei",
+      "version": "1.0",
+      "file": "hebei_v2.bin",
+      "size": 93072920,
+      "sha256": "bd621fa54a57ae0014728fa04e5b6fd6e06e48cf59bef1eac46b0cd92efca713",
+      "coverage": "河北全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "山西",
+      "province_en": "shanxi",
+      "version": "1.0",
+      "file": "shanxi_v2.bin",
+      "size": 42925998,
+      "sha256": "da3559670df7ef44fcc455b7dfd42aa28f84e0031cdfbd81fb2daf98329b47b7",
+      "coverage": "山西全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "内蒙古",
+      "province_en": "neimenggu",
+      "version": "1.0",
+      "file": "neimenggu_v2.bin",
+      "size": 159650172,
+      "sha256": "d304e508126543de6e36ffa371f9a3cd3135518de31754581be641310150d9ae",
+      "coverage": "内蒙古全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "辽宁",
+      "province_en": "liaoning",
+      "version": "1.0",
+      "file": "liaoning_v2.bin",
+      "size": 25184412,
+      "sha256": "d78cb48d7d67f38cbe585e00b2ea944f88a27c6f5eada8809c82191946f16828",
+      "coverage": "辽宁全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "吉林",
+      "province_en": "jilin",
+      "version": "1.0",
+      "file": "jilin_v2.bin",
+      "size": 40787060,
+      "sha256": "b99dca5e142ac67135c508172171f5e63c83885974b2aea0bc31457d9b56ac96",
+      "coverage": "吉林全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "黑龙江",
+      "province_en": "heilongjiang",
+      "version": "1.0",
+      "file": "heilongjiang_v2.bin",
+      "size": 48903426,
+      "sha256": "4b94f6d7eab294bef64290dd51691fd653a1e1a886c501f6ad4bfe7ade9c094c",
+      "coverage": "黑龙江全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "上海",
+      "province_en": "shanghai",
+      "version": "1.0",
+      "file": "shanghai_v2.bin",
+      "size": 16451100,
+      "sha256": "2580c1c8c7c7cd5b308e9d36955628661deb1952085d1baa48b9b849b9eaf0ca",
+      "coverage": "上海全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "江苏",
+      "province_en": "jiangsu",
+      "version": "1.2",
+      "file": "jiangsu_v2.bin",
+      "size": 81926152,
+      "sha256": "7ae5932b626f3a2f3ff354ffb7c0718cdfef47c4aca2263a5fdb0a705ec22f40",
+      "coverage": "江苏全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "浙江",
+      "province_en": "zhejiang",
+      "version": "1.0",
+      "file": "zhejiang_v2.bin",
+      "size": 71766358,
+      "sha256": "dabefe250d819a174137c3bee70b6badd6d308c91af83c5b2ade685bf7a28ce3",
+      "coverage": "浙江全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "安徽",
+      "province_en": "anhui",
+      "version": "1.0",
+      "file": "anhui_v2.bin",
+      "size": 62529690,
+      "sha256": "bcbbd4cf30125dfe59b156aec141b705284da9ba2f1210b20d8a764ed96b7735",
+      "coverage": "安徽全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "福建",
+      "province_en": "fujian",
+      "version": "1.0",
+      "file": "fujian_v2.bin",
+      "size": 43651882,
+      "sha256": "3101ae3c3ac2bda81b1e45a1670dce8ac7090538bbe4fb8e92340407258b5fba",
+      "coverage": "福建全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "江西",
+      "province_en": "jiangxi",
+      "version": "1.0",
+      "file": "jiangxi_v2.bin",
+      "size": 51773510,
+      "sha256": "5df3b127f4b12c9aea9ebabc6119afdee692bee5c043f3a701bdb6b9c6dc0f63",
+      "coverage": "江西全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "山东",
+      "province_en": "shandong",
+      "version": "1.3",
+      "file": "shandong_v2.bin",
+      "size": 57459484,
+      "sha256": "2ed305df0d9769391a91915e2f87802c87caaa22ff8791b6f00c937c8635e1d1",
+      "coverage": "山东全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "河南",
+      "province_en": "henan",
+      "version": "1.0",
+      "file": "henan_v2.bin",
+      "size": 60827708,
+      "sha256": "eecab94b0b4301f236ac182ceafe6fa14676fc5eb1983d1d0b18deaa718de911",
+      "coverage": "河南全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "湖北",
+      "province_en": "hubei",
+      "version": "1.0",
+      "file": "hubei_v2.bin",
+      "size": 59091600,
+      "sha256": "425371a7fd51697a3deef280c47b46999933652b4bfbd291d18e5f52e46a8411",
+      "coverage": "湖北全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "湖南",
+      "province_en": "hunan",
+      "version": "1.0",
+      "file": "hunan_v2.bin",
+      "size": 52397346,
+      "sha256": "f5a9fc39cbbff7ef1e93d295e7b30044f4457b54c85d14523ffd169b0ee77bc1",
+      "coverage": "湖南全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "广东",
+      "province_en": "guangdong",
+      "version": "1.0",
+      "file": "guangdong_v2.bin",
+      "size": 94971802,
+      "sha256": "81bc55f92d6bce32bd66adfe238493479a2cba1ffa01084547cccaea190322d6",
+      "coverage": "广东全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "广西",
+      "province_en": "guangxi",
+      "version": "1.0",
+      "file": "guangxi_v2.bin",
+      "size": 56772888,
+      "sha256": "7645c3fa36b3749ecd08a6d6106da88bf3fc973be20ffd0d2924192d5369c8a4",
+      "coverage": "广西全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "海南",
+      "province_en": "hainan",
+      "version": "1.0",
+      "file": "hainan_v2.bin",
+      "size": 5988638,
+      "sha256": "57e90a8837b6d5a15c5d38584b6a3f293f15eaf1ffc307ac6ece6e361e935060",
+      "coverage": "海南全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "重庆",
+      "province_en": "chongqing",
+      "version": "1.0",
+      "file": "chongqing_v2.bin",
+      "size": 40470150,
+      "sha256": "9d8936b4e8cb904cb8b6e0400ef02ba48155b95d9ceb6551561907b15eb8925f",
+      "coverage": "重庆全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "四川",
+      "province_en": "sichuan",
+      "version": "1.0",
+      "file": "sichuan_v2.bin",
+      "size": 137394458,
+      "sha256": "3cb2724246558cd66698e9906df86d233fe76888abe0c342f420d8980f38c082",
+      "coverage": "四川全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "贵州",
+      "province_en": "guizhou",
+      "version": "1.0",
+      "file": "guizhou_v2.bin",
+      "size": 41243680,
+      "sha256": "2446ab6d0543e60135c04bb0a695cdd64b7b8c933a420fdd9dc8bf34fc548158",
+      "coverage": "贵州全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "云南",
+      "province_en": "yunnan",
+      "version": "1.0",
+      "file": "yunnan_v2.bin",
+      "size": 99304742,
+      "sha256": "8eb7585c485785e3d2943f28c376b832f431af699f0950e66662746fd62fde5b",
+      "coverage": "云南全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "西藏",
+      "province_en": "xizang",
+      "version": "1.0",
+      "file": "xizang_v2.bin",
+      "size": 44482290,
+      "sha256": "2988cefca6d113e3e00bbb96a56e1418fb2eaf0fc00b98d91c26ef0b4e81f94f",
+      "coverage": "西藏全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "陕西",
+      "province_en": "shaanxi",
+      "version": "1.0",
+      "file": "shaanxi_v2.bin",
+      "size": 79420188,
+      "sha256": "908233a03a909e746861d412480a3d04311cc18bffe862622f0d3eb9d1e26332",
+      "coverage": "陕西全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "甘肃",
+      "province_en": "gansu",
+      "version": "1.0",
+      "file": "gansu_v2.bin",
+      "size": 82911822,
+      "sha256": "d8589ff135ea03c24a7abdfc3b7d4bbaebee85b468ee809c6d305647e9254a6a",
+      "coverage": "甘肃全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "青海",
+      "province_en": "qinghai",
+      "version": "1.0",
+      "file": "qinghai_v2.bin",
+      "size": 28721362,
+      "sha256": "0630f4485bb8bf4358a8e81be33dbc708e8aefa41e178e8977efa9cb49782ac7",
+      "coverage": "青海全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "宁夏",
+      "province_en": "ningxia",
+      "version": "1.0",
+      "file": "ningxia_v2.bin",
+      "size": 14552386,
+      "sha256": "c39628bc1f8e3ddfc5b4e94a67a20a8882650491f511dbfeddc6b279d2f6a220",
+      "coverage": "宁夏全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "新疆",
+      "province_en": "xinjiang",
+      "version": "1.0",
+      "file": "xinjiang_v2.bin",
+      "size": 38506438,
+      "sha256": "b3187b3bd3127ff946302fa70c6e3a900256e76db71a9fe20e8ebd1ebf3b9c37",
+      "coverage": "新疆全省（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "台湾",
+      "province_en": "taiwan",
+      "version": "1.0",
+      "file": "taiwan_v2.bin",
+      "size": 99886,
+      "sha256": "e6e2ef2d78ea0e7b4ff04f7926a7d5c705011d0dab430cca427bb64f83aef2f8",
+      "coverage": "台湾全境（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "香港",
+      "province_en": "hongkong",
+      "version": "1.0",
+      "file": "hongkong_v2.bin",
+      "size": 15477484,
+      "sha256": "e8872b841f0166fa62281582d7d17229bbef9a65708c82abbd4b38ddbe87b865",
+      "coverage": "香港全境（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    },
+    {
+      "province": "澳门",
+      "province_en": "macau",
+      "version": "1.0",
+      "file": "macau_v2.bin",
+      "size": 2146708,
+      "sha256": "46914d31dd1af30d9b76fcea1c000d3fdc7cb4383aac7df841b2035c98e50758",
+      "coverage": "澳门全境（v2 瓦片·全国统一网格 origin(72,17)：等级路网+水系+面要素，GCJ-02，1km 网格，格式 RV20 见 esp32moniqi plan.md §4）",
+      "min_app_version": "1.3.6"
+    }
+  ]
+}
